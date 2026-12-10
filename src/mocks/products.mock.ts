@@ -1,47 +1,53 @@
 // Import all product images
-import MatSurf1 from "@/shop/assets/home/MatSurf/Mat_Surf_1.webp";
-import MatSurf2 from "@/shop/assets/home/MatSurf/Mat_Surf_2.webp";
-import MatSurf3 from "@/shop/assets/home/MatSurf/Mat_Surf_3.webp";
-import MatSurf4 from "@/shop/assets/home/MatSurf/Mat_Surf_4.webp";
-import MatSurf5 from "@/shop/assets/home/MatSurf/Mat_Surf_5.webp";
-import MatSurf6 from "@/shop/assets/home/MatSurf/Mat_Surf_6.webp";
-import MatSurf7 from "@/shop/assets/home/MatSurf/Mat_Surf_7.webp";
+import MatSurf1 from "@/shop/assets/MatSurf/Mat_Surf_1.webp";
+import MatSurf2 from "@/shop/assets/MatSurf/Mat_Surf_2.webp";
+import MatSurf3 from "@/shop/assets/MatSurf/Mat_Surf_3.webp";
+import MatSurf4 from "@/shop/assets/MatSurf/Mat_Surf_4.webp";
+import MatSurf5 from "@/shop/assets/MatSurf/Mat_Surf_5.webp";
+import MatSurf6 from "@/shop/assets/MatSurf/Mat_Surf_6.webp";
+import MatSurf7 from "@/shop/assets/MatSurf/Mat_Surf_7.webp";
 
-import PaddleSUP1 from "@/shop/assets/home/PaddleSUP/Paddle-SUP-1.webp";
-import PaddleSUP2 from "@/shop/assets/home/PaddleSUP/Paddle-SUP-2.webp";
-import PaddleSUP3 from "@/shop/assets/home/PaddleSUP/Paddle-SUP-3.webp";
-import PaddleSUP4 from "@/shop/assets/home/PaddleSUP/Paddle-SUP-4.webp";
-import PaddleSUP5 from "@/shop/assets/home/PaddleSUP/Paddle-SUP-5.webp";
-import PaddleSUP6 from "@/shop/assets/home/PaddleSUP/Paddle-SUP-6.webp";
-import PaddleSUP7 from "@/shop/assets/home/PaddleSUP/Paddle-SUP-7.webp";
+import PaddleSUP1 from "@/shop/assets/PaddleSUP/Paddle-SUP-1.webp";
+import PaddleSUP2 from "@/shop/assets/PaddleSUP/Paddle-SUP-2.webp";
+import PaddleSUP3 from "@/shop/assets/PaddleSUP/Paddle-SUP-3.webp";
+import PaddleSUP4 from "@/shop/assets/PaddleSUP/Paddle-SUP-4.webp";
+import PaddleSUP5 from "@/shop/assets/PaddleSUP/Paddle-SUP-5.webp";
+import PaddleSUP6 from "@/shop/assets/PaddleSUP/Paddle-SUP-6.webp";
+import PaddleSUP7 from "@/shop/assets/PaddleSUP/Paddle-SUP-7.webp";
 
-import Poncho1 from "@/shop/assets/home/Ponchos/Poncho-1.webp";
-import Poncho2 from "@/shop/assets/home/Ponchos/Poncho-2.webp";
-import Poncho3 from "@/shop/assets/home/Ponchos/Poncho-3.webp";
-import Poncho4 from "@/shop/assets/home/Ponchos/Poncho-4.webp";
+import Poncho1 from "@/shop/assets/Ponchos/Poncho-1.webp";
+import Poncho2 from "@/shop/assets/Ponchos/Poncho-2.webp";
+import Poncho3 from "@/shop/assets/Ponchos/Poncho-3.webp";
+import Poncho4 from "@/shop/assets/Ponchos/Poncho-4.webp";
 
-import Maui1 from "@/shop/assets/home/BolsoMaui/bolsoMaui-1.webp";
-import Maui2 from "@/shop/assets/home/BolsoMaui/bolsoMaui-2.webp";
-import Maui3 from "@/shop/assets/home/BolsoMaui/bolsoMaui-3.webp";
-import Maui4 from "@/shop/assets/home/BolsoMaui/bolsoMaui-4.webp";
-import Maui5 from "@/shop/assets/home/BolsoMaui/bolsoMaui-5.webp";
-import Maui6 from "@/shop/assets/home/BolsoMaui/bolsoMaui-6.webp";
-import Maui7 from "@/shop/assets/home/BolsoMaui/bolsoMaui-7.webp";
+import Maui1 from "@/shop/assets/BolsoMaui/bolsoMaui-1.webp";
+import Maui2 from "@/shop/assets/BolsoMaui/bolsoMaui-2.webp";
+import Maui3 from "@/shop/assets/BolsoMaui/bolsoMaui-3.webp";
+import Maui4 from "@/shop/assets/BolsoMaui/bolsoMaui-4.webp";
+import Maui5 from "@/shop/assets/BolsoMaui/bolsoMaui-5.webp";
+import Maui6 from "@/shop/assets/BolsoMaui/bolsoMaui-6.webp";
+import Maui7 from "@/shop/assets/BolsoMaui/bolsoMaui-7.webp";
 
-import Mat1 from "@/shop/assets/home/MatPlayero/mat-1.webp";
-import Mat2 from "@/shop/assets/home/MatPlayero/mat-2.webp";
-import Mat3 from "@/shop/assets/home/MatPlayero/mat-3.webp";
-import Mat4 from "@/shop/assets/home/MatPlayero/mat-4.webp";
-import Mat5 from "@/shop/assets/home/MatPlayero/mat-5.webp";
-import Mat6 from "@/shop/assets/home/MatPlayero/mat-6.webp";
+import Mat1 from "@/shop/assets/MatPlayero/mat-1.webp";
+import Mat2 from "@/shop/assets/MatPlayero/mat-2.webp";
+import Mat3 from "@/shop/assets/MatPlayero/mat-3.webp";
+import Mat4 from "@/shop/assets/MatPlayero/mat-4.webp";
+import Mat5 from "@/shop/assets/MatPlayero/mat-5.webp";
+import Mat6 from "@/shop/assets/MatPlayero/mat-6.webp";
 
-import bolsitoFerza1 from "@/shop/assets/home/BolsitoFerza/bolsito-ferza-1.webp";
-import bolsitoFerza2 from "@/shop/assets/home/BolsitoFerza/bolsito-ferza-2.webp";
-import bolsitoFerza3 from "@/shop/assets/home/BolsitoFerza/bolsito-ferza-3.webp";
+import bolsitoFerza1 from "@/shop/assets/BolsitoFerza/bolsito-ferza-1.webp";
+import bolsitoFerza2 from "@/shop/assets/BolsitoFerza/bolsito-ferza-2.webp";
+import bolsitoFerza3 from "@/shop/assets/BolsitoFerza/bolsito-ferza-3.webp";
 
-import portaQuilla1 from "@/shop/assets/home/PortaQuilla/portaQuilla-1.webp";
-import portaQuilla2 from "@/shop/assets/home/PortaQuilla/portaQuilla-2.webp";
-import portaQuilla3 from "@/shop/assets/home/PortaQuilla/portaQuilla-3.webp";
+import portaQuilla1 from "@/shop/assets/PortaQuilla/portaQuilla-1.webp";
+import portaQuilla2 from "@/shop/assets/PortaQuilla/portaQuilla-2.webp";
+import portaQuilla3 from "@/shop/assets/PortaQuilla/portaQuilla-3.webp";
+
+import portaLibro1 from "@/shop/assets/PortaLibro/PortaLibro1.webp";
+import portaLibro2 from "@/shop/assets/PortaLibro/PortaLibro2.webp";
+import portaLibro3 from "@/shop/assets/PortaLibro/PortaLibro3.webp";
+import portaLibro4 from "@/shop/assets/PortaLibro/PortaLibro4.webp";
+
 export interface Imagen {
   id: string;
   name: string;
@@ -414,6 +420,58 @@ Confeccionado a mano en tela acolchada, ideal para mantener tus quillas protegid
 **📏 Medidas:** 30 × 27,5 cm.<br /><br />
 
 *¡Pequeños detalles que acompañan grandes aventuras!* 🌊<br />
+**FERZA** | Hecho a mano, inspirado en el mar. 🐚`,
+    habilitado: true,
+    topVenta: false,
+  },
+  {
+    id: "8",
+    name: "Portalibros FERZA",
+    price: 14900,
+    imagenes: [{
+      id: "1",
+      name: "portaLibro1",
+      imagen: portaLibro1,
+      habilitado: true,
+    },
+    {
+      id: "2",
+      name: "portaLibro2",
+      imagen: portaLibro2,
+      habilitado: true,
+    },
+    {
+      id: "3",
+      name: "portaLibro3",
+      imagen: portaLibro3,
+      habilitado: true,
+    },
+        {
+      id: "4",
+      name: "portaLibro4",
+      imagen: portaLibro4,
+      habilitado: true,
+    },
+    ],
+    category: "mar",
+    description:  `**📚 Portalibros FERZA | 🐚**
+
+¡Porque los buenos libros merecen acompañarte a todas partes! 🤍<br />
+Ideal para llevar tus lecturas a la playa, de vacaciones o disfrutar de un ratito de desconexión. También puedes utilizarlo para proteger y transportar tu iPad con estilo.<br /><br />
+
+**✨ ¿Por qué lo amarás?**<br />
+🛡️ Interior acolchado para mayor protección.<br />
+🔒 Cierre superior para mantener tus esenciales protegidos.<br />
+👜 Dos bolsillos exteriores para guardar tus lentes, lápices o accesorios.<br />
+🤍 Asa lateral para transportarlo cómodamente.<br />
+🌺 Disponible en lona impermeable o tela de algodón. ¡Tú eliges!<br /><br />
+
+**📏 Medidas:** 24 × 28,5 cm.<br /><br />
+
+Elige tu estampado favorito y lleva contigo tus mejores historias. 📖<br />
+*Consulta la compatibilidad con las medidas de tu iPad.*<br /><br />
+
+*Hecho a mano, con amor y un poquito de mar.* 🌊<br />
 **FERZA** | Hecho a mano, inspirado en el mar. 🐚`,
     habilitado: true,
     topVenta: false,
