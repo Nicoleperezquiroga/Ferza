@@ -426,7 +426,7 @@ Confeccionado a mano en tela acolchada, ideal para mantener tus quillas protegid
   },
   {
     id: "8",
-    name: "Portalibros FERZA",
+    name: "Porta Libros FERZA",
     price: 14900,
     imagenes: [{
       id: "1",
@@ -454,7 +454,7 @@ Confeccionado a mano en tela acolchada, ideal para mantener tus quillas protegid
     },
     ],
     category: "mar",
-    description:  `**📚 Portalibros FERZA | 🐚**
+    description:  `**📚 Porta Libros FERZA | 🐚**
 
 ¡Porque los buenos libros merecen acompañarte a todas partes! 🤍<br />
 Ideal para llevar tus lecturas a la playa, de vacaciones o disfrutar de un ratito de desconexión. También puedes utilizarlo para proteger y transportar tu iPad con estilo.<br /><br />
