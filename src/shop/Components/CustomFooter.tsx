@@ -6,7 +6,7 @@ export const CustomFooter = () => {
               {/* Footer */}
       <footer className="font-montserrat border-t py-12 px-4 lg:px-8 mt-16">
         <div className="container mx-auto">
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-8">
+           {/*<div className="grid grid-cols-1 md:grid-cols-4 gap-8">
             <div>
               <CustomLogo/>
               <p className="text-sm text-muted-foreground">
@@ -43,7 +43,7 @@ export const CustomFooter = () => {
                 <li><a href="#" className="hover:text-foreground">.....</a></li>
               </ul>
             </div>
-          </div>
+          </div>*/}
           
           <div className="border-t mt-8 pt-8 text-center text-sm text-muted-foreground">
             <p>&copy; {new Date().getFullYear()} Todos los derechos reservados.</p>
